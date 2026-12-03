@@ -1,217 +1,664 @@
- <!DOCTYPE html>
-  <html lang="en">
-  <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      <title>Home-page</title>
-      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
-      <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-      <section>
-          <div class="container-fluid">
-          <div class="top-bar">
-  <p>24/7 Hospital Services | Book Appointments | Manage Patient Records</p>
-  <select>
-    <option>English</option> 
-    <option>Arabic</option>                                      
-  </select>                                      
-      </div>
+<!DOCTYPE html>
+<html lang="en">
 
-  <nav class="navbar navbar-expand-lg bg-body-tertiary">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#">Smart Hospital</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Doctors</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link " href="#">Departments</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" >Appointments</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" >Sign up</a>
-          </li>
-        </ul>
-        
-<form class="search-box" role="search">
-    <input
-        class="form-control"
-        type="search"
-        placeholder="What are you looking for?"
-    >
-</form>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      </div>
-    </div>
-  </nav>
+    <title>Smart Hospital Management System</title>
 
-  <div class="main-content">
-  <div class="list-group">
-      <select class="list-group-item list-group-item-action">
-      <option>Patient Management</option>
-      <option>Add Patient</option>
-      <option>Search Patient</option>
-       <option>Search Patient</option>
-        <option> Delete Patient</option>
-      </select>
-      <select class="list-group-item list-group-item-action">
-      <option>Doctor Management</option>
-      <option>Add Doctor</option>
-      <option>View Doctors</option>
-       <option>Doctor Schedule</option>
-      </select> 
-  <a href="" class="list-group-item list-group-item-action">Dentistry</a>
-  <a href="" class="list-group-item list-group-item-action">
-Laboratory</a>
-  <a href="" class="list-group-item list-group-item-action">Medicine</a>
-  <a href="" class="list-group-item list-group-item-action">Appointment Management</a>
-  <a href="" class="list-group-item list-group-item-action">Dashboard & Statistics</a>
-  <a href="" class="list-group-item list-group-item-action">Emergency Management</a>
-  </div>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <div class="banner">
-  <div class="banner-text">
-  <div class="med-title">
-      <img src="images/health.png" class="health-img">   
-      </div>
-<a href="#services" class="hero-click" aria-label="Explore Services"></a>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-      </div>
- 
-  </div>
-      </div>
-  
-<div class="hospital-service">
-      <div>
-      <p class="Our-Hospital">Our Hospital</p>
-      <h2>Hospital Services</h2>
-      </div>
-  
-  <div class="row g-4">
-  <div class="col-md-3 col-10 mx-auto">
-  <div class="card" >
-    <div class="medical-img">
-      <img src="images/Emergency.png" class="card-img-top" alt="...">
-      <button class="cart-btn">Open Service</button>
-    </div>
-     <div class="card-body">
-    <h5 class="card-text">Emergency Management</h5>
-<p>Manage emergency cases based on priority.</p>
-    </div>
-  </div>
-  </div>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-  <div class="col-md-3 col-10 mx-auto">
-  <div class="card">
-    <div class="medical-img">
-  <img src="images/Patient Management.png" class="patient-img" alt="...">
-  <img src="images/Vector (2).png" class="heart" alt="...">
-      <img src="images/Fill Eye.png" class="eye" alt="...">
-    <button class="cart-btn">Open Service</button>
-    </div>
-     <div class="card-body">
-    <h5 class="card-text">Patient Management</h5>
-<p>Manage, update, and search patient records.</p>
-    
-  </div>
-  </div>
-  </div>
+<body>
 
-  <div class="col-md-3 col-10 mx-auto">
-  <div class="card" >
-    <div class="medical-img">
-        <img src="images/Appointment Management.png" class="card-img-top" alt="...">
-      <img src="images/Vector (2).png" class="heart" alt="...">
-      <img src="images/Fill Eye.png" class="eye" alt="...">
-    <button class="cart-btn">Open Service</button>
-    </div>
-    <div class="card-body">
-    <h5 class="card-text">Appointment Management</h5>
-<p>Book, view, and cancel appointments.</p>
-    
-  </div>
-  </div>
-  </div>
+<div class="container-fluid p-0" id="home">
 
-  <div class="col-md-3 col-10 mx-auto">
-  <div class="card">
-      <div class="medical-img">
-  <img src="images/Doctor Management.png" class="card-img-top" alt="...">
- 
-      <img src="images/Fill Eye.png" class="eye" alt="...">
-    <img src="images/Vector (2).png" class="heart" alt="...">
-    <button class="cart-btn">Open Service</button>
-      </div>
+    <div class="top-bar">
+        <p>
+            24/7 Hospital Services | Book Appointments | Manage Patient Records
+        </p>
 
-    <div class="card-body">
-    <h5 class="card-text">Doctor Management </h5>
-<p>View doctors, specialties, and schedules.</p>
-  </div>
-  </div>
-  </div>
-  </div>
-  </div>
-
-  <a href="" class="Service">View All Services</a>
-  <div class="flash-header">
-  </div>
-
-  <div class="best-selling">
-    <div class="flash-header">
-  <p class="today">Hospital Overview</p>
-      <h2>Hospital Dashboard & Statistics</h2>
-      <a href="" class="product">View All</a>
+        <select>
+            <option>English</option>
+            <option>Arabic</option>
+        </select>
     </div>
 
-    
-<div class="row g-3 mt-4">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
 
-    <div class="col-6">
-        <div class="card text-center p-4">
-        <img src="images/Healthcare Group.png" class="stat-icon" alt="Patients">
-            <h4>Total Patients</h4>
-            <h2>0</h2>
+            <a class="navbar-brand" href="#home">
+                Smart Hospital
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#doctors">
+                            Doctors
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">
+                            Departments
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#appointments">
+                            Appointments
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">
+                            Sign Up
+                        </a>
+                    </li>
+
+                </ul>
+
+                <form class="search-box" role="search">
+                    <input
+                        class="form-control"
+                        type="search"
+                        placeholder="What are you looking for?">
+                </form>
+
+            </div>
         </div>
+    </nav>
+
+
+    <div class="main-content">
+
+        <div class="list-group">
+
+            <select class="list-group-item list-group-item-action">
+                <option>Patient Management</option>
+                <option>Add Patient</option>
+                <option>View Patients</option>
+                <option>Search Patient</option>
+                <option>Delete Patient</option>
+            </select>
+
+            <select class="list-group-item list-group-item-action">
+                <option>Doctor Management</option>
+                <option>Add Doctor</option>
+                <option>View Doctors</option>
+                <option>Doctor Schedule</option>
+            </select>
+
+            <a href="#services"
+               class="list-group-item list-group-item-action">
+                Dentistry
+            </a>
+
+            <a href="#services"
+               class="list-group-item list-group-item-action">
+                Laboratory
+            </a>
+
+            <a href="#services"
+               class="list-group-item list-group-item-action">
+                Medicine
+            </a>
+
+            <a href="#appointments"
+               class="list-group-item list-group-item-action">
+                Appointment Management
+            </a>
+
+            <a href="#dashboard"
+               class="list-group-item list-group-item-action">
+                Dashboard & Statistics
+            </a>
+
+            <a href="#emergency"
+               class="list-group-item list-group-item-action">
+                Emergency Management
+            </a>
+
+        </div>
+
+
+        <div class="banner">
+
+            <img src="images/health.png"
+                 class="health-img"
+                 alt="Smart Hospital">
+
+            <a href="#services"
+               class="hero-click"
+               aria-label="Explore Services"></a>
+
+        </div>
+
     </div>
 
-    <div class="col-6">
-        <div class="card text-center p-4">
-            <img src="images/Modern Doctor .png" class="stat-icon" alt="Doctors">
-            <h4>Total Doctors</h4>
-            <h2>0</h2>
+
+    <div class="hospital-service" id="services">
+
+        <div>
+            <p class="Our-Hospital">Our Hospital</p>
+            <h2>Hospital Services</h2>
         </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-3 col-sm-6 col-12"
+                 id="emergency">
+
+                <div class="card">
+
+                    <div class="medical-img">
+
+                        <img src="images/Emergency.png"
+                             class="card-img-top"
+                             alt="Emergency Management">
+
+                        <a href="emergency.html" class="cart-btn">
+                            Open Service
+                        </a>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <h5 class="card-text">
+                            Emergency Management
+                        </h5>
+
+                        <p>
+                            Manage emergency cases based on priority.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="col-md-3 col-sm-6 col-12"
+                 id="patients">
+
+                <div class="card">
+
+                    <div class="medical-img">
+
+                        <img src="images/Patient Management.png"
+                             class="card-img-top"
+                             alt="Patient Management">
+
+                        <a href="patients.html" class="cart-btn">
+                            Open Service
+                        </a>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <h5 class="card-text">
+                            Patient Management
+                        </h5>
+
+                        <p>
+                            Manage, update, and search patient records.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="col-md-3 col-sm-6 col-12"
+                 id="appointments">
+
+                <div class="card">
+
+                    <div class="medical-img">
+
+                        <img src="images/Appointment Management.png"
+                             class="card-img-top"
+                             alt="Appointment Management">
+
+                        <a href="appointments.html" class="cart-btn">
+                            Open Service
+                        </a>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <h5 class="card-text">
+                            Appointment Management
+                        </h5>
+
+                        <p>
+                            Book, view, and cancel appointments.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="col-md-3 col-sm-6 col-12"
+                 id="doctors">
+
+                <div class="card">
+
+                    <div class="medical-img">
+
+                        <img src="images/Doctor Management.png"
+                             class="card-img-top"
+                             alt="Doctor Management">
+
+                        <a href="doctors.html" class="cart-btn">
+                            Open Service
+                        </a>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <h5 class="card-text">
+                            Doctor Management
+                        </h5>
+
+                        <p>
+                            View doctors, specialties, and schedules.
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
     </div>
 
-    <div class="col-6">
-        <div class="card text-center p-4">
-            <img src="images/calender.png" class="stat-icon" alt="Appointments">
-            <h4>Total Appointments</h4>
-            <h2>0</h2>
+
+    <a href="#services" class="Service">
+        View All Services
+    </a>
+
+
+    <div class="best-selling" id="dashboard">
+
+        <div class="flash-header">
+
+            <p class="today">Hospital Overview</p>
+
+            <h2>Hospital Dashboard & Statistics</h2>
+
         </div>
+
+
+        <div class="row g-3 mt-4">
+
+            <div class="col-6">
+
+                <div class="card text-center p-4">
+
+                    <img src="images/Healthcare Group.png"
+                         class="stat-icon"
+                         alt="Patients">
+
+                    <h4>Total Patients</h4>
+
+                    <h2>0</h2>
+
+                </div>
+            </div>
+
+
+            <div class="col-6">
+
+                <div class="card text-center p-4">
+
+                    <img src="images/Modern Doctor .png"
+                         class="stat-icon"
+                         alt="Doctors">
+
+                    <h4>Total Doctors</h4>
+
+                    <h2>0</h2>
+
+                </div>
+            </div>
+
+
+            <div class="col-6">
+
+                <div class="card text-center p-4">
+
+                    <img src="images/calender.png"
+                         class="stat-icon"
+                         alt="Appointments">
+
+                    <h4>Total Appointments</h4>
+
+                    <h2>0</h2>
+
+                </div>
+            </div>
+
+
+            <div class="col-6">
+
+                <div class="card text-center p-4">
+
+                    <img src="images/Ambulance Emergency.png"
+                         class="stat-icon"
+                         alt="Emergency">
+
+                    <h4>Emergency Cases</h4>
+
+                    <h2>0</h2>
+
+                </div>
+            </div>
+
+        </div>
+
     </div>
 
-    <div class="col-6">
-        <div class="card text-center p-4">
-            <img src="images/Ambulance Emergency.png" class="stat-icon" alt="Emergency">
-            <h4>Emergency Cases</h4>
-            <h2>0</h2>
+
+    <div class="how-it-works">
+
+        <p>Getting Started</p>
+
+        <h2>How Smart Hospital Works</h2>
+
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-md-4">
+
+                <a href="patients.html" class="step-card">
+
+                    <h3>01</h3>
+
+                    <h4>Register Patient</h4>
+
+                    <p>
+                        Add and manage patient information.
+                    </p>
+
+                </a>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <a href="doctors.html" class="step-card">
+
+                    <h3>02</h3>
+
+                    <h4>Choose Doctor</h4>
+
+                    <p>
+                        Find doctors and view their schedules.
+                    </p>
+
+                </a>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <a href="appointments.html" class="step-card">
+
+                    <h3>03</h3>
+
+                    <h4>Book Appointment</h4>
+
+                    <p>
+                        Schedule and manage appointments.
+                    </p>
+
+                </a>
+
+            </div>
+
         </div>
+
     </div>
+
+
+    <div class="container my-5">
+
+        <div class="hospital-info">
+
+            <p class="hospital-label">
+                WHY SMART HOSPITAL?
+            </p>
+
+            <h2>
+                Built for Smarter Hospital Management
+            </h2>
+
+            <p class="hospital-description">
+                A unified system designed to simplify hospital
+                operations and improve everyday management.
+            </p>
+
+
+            <div class="row g-3">
+
+                <div class="col-md-4 col-12">
+
+                    <a href="search.html" class="hospital-feature">
+
+                        <i class="bi bi-search"></i>
+
+                        <h4>Fast Search</h4>
+
+                    </a>
+
+                </div>
+
+
+                <div class="col-md-4 col-12">
+
+                    <a href="emergency.html" class="hospital-feature">
+
+                        <i class="bi bi-heart-pulse"></i>
+
+                        <h4>Emergency Priority</h4>
+
+                    </a>
+
+                </div>
+
+
+                <div class="col-md-4 col-12">
+
+                    <a href="data.html" class="hospital-feature">
+
+                        <i class="bi bi-folder2-open"></i>
+
+                        <h4>Data Management</h4>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer class="bg-dark text-white pt-5 pb-3 mt-4">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-3 col-12 mb-4">
+
+                    <h3 class="fw-bold mb-3">
+                        Smart Hospital
+                    </h3>
+
+                    <h5 class="mb-3">
+                        About Our System
+                    </h5>
+
+                    <p class="text-white-50">
+                        Manage patients, doctors, appointments,
+                        and emergency cases easily.
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-3 col-12 mb-4">
+
+                    <h5 class="mb-3">
+                        Hospital Support
+                    </h5>
+
+                    <p class="text-white-50">
+                        Patient Management
+                    </p>
+
+                    <p class="text-white-50">
+                        Appointment Assistance
+                    </p>
+
+                    <p class="text-white-50">
+                        Emergency Management
+                    </p>
+
+                </div>
+
+
+                <div class="col-md-3 col-12 mb-4">
+
+                    <h5 class="mb-3">
+                        Hospital Management
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="patients.html"
+                               class="text-white-50 text-decoration-none">
+                                Patients
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="doctors.html"
+                               class="text-white-50 text-decoration-none">
+                                Doctors
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="appointments.html"
+                               class="text-white-50 text-decoration-none">
+                                Appointments
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="emergency.html"
+                               class="text-white-50 text-decoration-none">
+                                Emergency
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-md-3 col-12 mb-4">
+
+                    <h5 class="mb-3">
+                        Quick Links
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="#home"
+                               class="text-white-50 text-decoration-none">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#services"
+                               class="text-white-50 text-decoration-none">
+                                Services
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#dashboard"
+                               class="text-white-50 text-decoration-none">
+                                Dashboard
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <p class="text-center text-white-50 m-0">
+                &copy; 2026 Smart Hospital Management System.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
 
 </div>
 
-  </div>
 
-  
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,44 +1,47 @@
-  .top-bar{
-        background: black;
-        color: white;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-        width: 100%;
-        padding: 1%;
-        }
-        .top-bar p{
-        margin: 0;
-        text-align: center;
-        width: 90%;
-        }
-        .top-bar a, .top-bar select{
-        margin-left: 1%;
-        color: white;
-        background: black;
-        border: 0;
-        }
-        .navbar{
-        padding: 1% 3%;
-        }
-        .navbar-nav{
-        width: 80%;
-        justify-content: center;
-        }
-        .nav-link{
-        color: black;
-        width: fit-content;
-        }
-        .nav-icon{
-        width: 25px;
-        margin-left: 12px;
-        }
-        .search-box{
-        position: relative;
-        width: 20%;
-        right: 2%;
-        }
+  
+.top-bar {
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 1%;
+}
+
+.top-bar p {
+    margin: 0;
+    text-align: center;
+    width: 90%;
+}
+
+.top-bar select {
+    margin-left: 1%;
+    color: white;
+    background: black;
+    border: 0;
+}
+
+.navbar {
+    padding: 1% 3%;
+}
+
+.navbar-nav {
+    width: 80%;
+    justify-content: center;
+}
+
+.nav-link {
+    color: black;
+    width: fit-content;
+}
+
+.search-box {
+    position: relative;
+    width: 320px;
+    max-width: 100%;
+}
 
 .search-box .form-control {
     width: 100%;
@@ -46,58 +49,48 @@
     border: 1px solid #ddd;
     border-radius: 5px;
     background: white;
-    text-decoration: none !important;
+    text-decoration: none;
 }
 
 .search-box .form-control::placeholder {
-    text-decoration: none;
     color: gray;
+    text-decoration: none;
 }
-        .form-control{
-        width: 100%;
-        border: 0;
-        background: white;
-        padding-right: 15%;
-        }
-        .search-box .btn{
-        position: absolute;
-        right: 9%;
-        top: 2%;
-        border: 0;
-        padding: 0%;
-        }
-        .search-icon{
-        width: 80%;
-        }
-        .main-content{
-        display: flex;
-        flex-wrap: wrap;
-        }
-        .list-group{
-        width: 20%;
-        margin-top: 4%;
-        }
-        .list-group-item{
-        border: 0;
-        color: black;
-        background: white;
-        }
-        .banner{
-        width: 70%;
-        display: flex;
-        align-items: center;
-        padding: 4%;
-        margin-left: 6%;
-        margin-top: 2%;
-        position: relative;
-        overflow: hidden;
-        min-height: 430px;
-        }
-        .banner-text{
-        color: white;
-        width: 30%;
-        margin-top: -3%;
-        }
+
+
+.main-content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.list-group {
+    width: 20%;
+    margin-top: 4%;
+}
+
+.list-group-item {
+    border: 0;
+    color: black;
+    background: white;
+}
+
+.banner {
+    width: 70%;
+    min-height: 430px;
+    margin-left: 6%;
+    margin-top: 2%;
+    position: relative;
+    overflow: hidden;
+}
+
+.health-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 
 .hero-click {
     position: absolute;
@@ -105,181 +98,106 @@
     bottom: 7%;
     width: 24%;
     height: 13%;
-    z-index: 10;
     cursor: pointer;
+    z-index: 10;
 }
 
 
-.health-img {
-    position: absolute;
-    top: 4%;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    margin: 0;
-     margin-right: 4%;
-        margin-top: -1%;
+.Our-Hospital {
+    border-left: 13px solid red;
+    padding-left: 2%;
+    color: red;
 }
 
-.banner a {
-    position: relative;
-    z-index: 2;
+.hospital-service {
+    margin-top: 90px;
+    margin-left: 90px;
+    margin-right: 40px;
 }
-        .mid-title{
-        display: flex;
-        }
-        .Our-Hospital{
-        border-left: 13px solid red;
-        padding-left: 2%;
-        color: red;
-        }
-        .hospital-service{  
-        flex-direction: column;
-        align-items: flex-start;
-        margin-top: 90px;
-        margin-left: 90px;
-        }
-        
+
 .hospital-service .row {
     width: 100%;
     margin-top: 40px;
 }
 
-        .colon{
-        margin-top: 22%;
-        margin-right: 3%;
-        }
-        .card{
-        border: none;
-        }
-        .card-img-top{
-        background-color: gray;
-        }
-        .new-price{
-        color: red;
-        }
+.card {
+    border: none;
+    height: 100%;
+}
+
 
 .medical-img {
-    width: 100%;
-    height: 220px;
-    overflow: hidden;
-    background-color: #f5f9fc;
-}
-
-.medical-img .card-img-top {
-   width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-.card {
-    height: 100%;
-}
-   .medical-img{
     position: relative;
     width: 100%;
     height: 300px;
     overflow: hidden;
     background-color: white;
-   }
-    .patient-img{
-        width: 100%;
-      height: 100%;
-        }
-       
-        .discount{
-        position: absolute;
-        top: 3%;
-        left: 2%;
-        background-color: rgb(195, 59, 59);
-        color: white;
-        padding: 1% 4%;
-        }
-        .cart-btn{
-        position: absolute;
-        color: white;
-        width: 100%;
-        background-color: black;
-        transform: translateY(30%);
-        transition: all 0.5s;
-        opacity: 0;
-        left: 0;
-        bottom: 0;
-        }
-        .medical-img:hover .cart-btn{
-        opacity: 1;
-     transform: translateY(-15px);
-        }
-        .Service{
-        background-color: rgb(195, 59, 59);
-        color: white;
-        padding: 1%;
-        text-align: center;
-        width: 15%;
-        margin: 3% auto;
-        text-decoration: none;
-        display: block;
-        }
-        .category-container{
-        display: flex;
-        margin-top: 7%;
-        }
-        .category{
-        margin-right: 2%;
-        }
-        .category img{
-        width: 100%;
-        }
-        .camera-img{
-        margin-top: -6%;
-        }
-        .best-selling{
-        width: 100%;
-        margin-top: -4%;
-        }
-        .best-selling .flash-header{
-        display: block;
-        margin-left: 3%;
-        }
-        .best-selling .product{
-        margin-left: 75%;
-        width: 10%;
-        }
-        .best-selling .card{
-        margin-left: 0%;
-        width: 100%;
-        }
-        .best-selling .card{
-        margin-right: 2%;
-        border: none;
-        }
-        .best-selling .card-img-top{
-        width: 90%;
-        margin-left: 10%;
-        }
-        .best-selling .card-body{
-        margin-left: 10%;
-        }
-        .best-selling .cart-btn{
-        width: 90%;
-        margin-left: 10%;
-        }
-        .best-selling .categories{
-        padding-left: 0.5%;
-        }
+}
+
+.medical-img .card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cart-btn {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    color: white;
+    background-color: black;
+    border: 0;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(30%);
+    transition: 0.5s;
+}
+
+.medical-img:hover .cart-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cart-btn:hover {
+    color: white;
+}
+
+
+.Service {
+    background-color: rgb(195, 59, 59);
+    color: white;
+    padding: 1%;
+    text-align: center;
+    width: 15%;
+    margin: 3% auto;
+    text-decoration: none;
+    display: block;
+}
+
+.Service:hover {
+    color: white;
+    background-color: #a52a2a;
+}
+
 
 .best-selling {
     display: block;
     width: 100%;
     clear: both;
+    margin-top: 40px;
     padding: 40px 25px;
 }
 
 .best-selling .flash-header {
     display: block;
     width: 100%;
-    margin-bottom: 30px;
+    margin-left: 3%;
+    margin-bottom: 25px;
 }
 
 .best-selling .flash-header .today {
@@ -289,38 +207,30 @@
 }
 
 .best-selling .flash-header h2 {
-    font-size: 28px;
+    font-size: 26px;
     font-weight: bold;
-    margin-bottom: 20px;
+    margin: 0;
 }
 
 .best-selling .card {
     width: 100%;
     height: 100%;
-    padding: 20px 10px;
+    min-height: 160px;
+    padding: 15px;
     margin: 0;
     border: 1px solid #e0e0e0;
     border-radius: 12px;
     text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
 }
 
 .best-selling .stat-icon {
-    width: 90px;
-    height: 90px;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto 15px;
-}
-.best-selling .stat-icon {
-  width: 60px;
+    width: 60px;
     height: 60px;
     object-fit: contain;
+    display: block;
     margin: 0 auto 10px;
 }
+
 .best-selling .card h4 {
     font-size: 16px;
     font-weight: 600;
@@ -331,32 +241,142 @@
     font-size: 26px;
     color: #0097a7;
 }
-.best-selling .card {
-    padding: 15px;
-    min-height: 160px;
+
+
+.how-it-works {
+    margin: 60px 0;
     text-align: center;
 }
 
-.best-selling {
-    display: block;
-    width: 100%;
-    clear: both;
-    margin-top: 40px;
+.how-it-works > p {
+    color: #0097a7;
+    font-weight: 600;
 }
 
-.best-selling .flash-header {
-    display: block;
-    width: 100%;
+.how-it-works > h2 {
     margin-bottom: 25px;
 }
 
-.best-selling .flash-header .Service {
-    margin-bottom: 8px;
+.step-card {
+    display: block;
+    background-color: #f3f9fc;
+    padding: 30px 20px;
+    border-radius: 12px;
+    height: 100%;
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.step-card h3 {
+    color: #0097a7;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.step-card h4 {
+    color: black;
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.step-card p {
+    color: black;
+}
+
+.step-card:hover {
+    background-color: #d9f2f5;
+    color: black;
+    transform: translateY(-5px);
+}
+
+.step-card:hover h3 {
     color: #0097a7;
 }
 
-.best-selling .flash-header h2 {
-    margin: 0;
-    font-size: 26px;
+.step-card:hover h4,
+.step-card:hover p {
+    color: black;
 }
 
+
+.hospital-info {
+    background-color: #e7f4f8;
+    padding: 45px;
+    border-radius: 16px;
+}
+
+.hospital-label {
+    color: #178b9e;
+}
+
+.hospital-info h2 {
+    color: #17344a;
+}
+
+.hospital-description {
+    color: #536b78;
+    margin-bottom: 30px;
+}
+
+.hospital-feature {
+    display: block;
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px 15px;
+    text-align: center;
+    height: 100%;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.hospital-feature h4 {
+    color: #17344a;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.hospital-feature i {
+    color: #158fa3;
+    font-size: 23px;
+}
+
+.hospital-feature:hover {
+    background-color: #d9f2f5;
+}
+
+.hospital-feature:hover h4 {
+    color: #17344a;
+}
+
+
+@media (max-width: 768px) {
+
+    .list-group {
+        width: 100%;
+    }
+
+    .banner {
+        width: 94%;
+        margin: 15px auto;
+        min-height: 250px;
+    }
+
+    .hospital-service {
+        margin: 40px 15px;
+    }
+
+    .Service {
+        width: 60%;
+    }
+
+    .hospital-info {
+        padding: 25px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+}
