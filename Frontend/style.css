@@ -1,4 +1,5 @@
   
+
 .top-bar {
     background: black;
     color: white;
@@ -58,6 +59,8 @@
 }
 
 
+/* HOME PAGE */
+
 .main-content {
     display: flex;
     flex-wrap: wrap;
@@ -103,6 +106,8 @@
 }
 
 
+/* HOSPITAL SERVICES */
+
 .Our-Hospital {
     border-left: 13px solid red;
     padding-left: 2%;
@@ -124,7 +129,6 @@
     border: none;
     height: 100%;
 }
-
 
 .medical-img {
     position: relative;
@@ -166,7 +170,6 @@
 .cart-btn:hover {
     color: white;
 }
-
 
 .Service {
     background-color: rgb(195, 59, 59);
@@ -351,6 +354,165 @@
 }
 
 
+/* LOGIN AND SIGN UP */
+
+.login-section {
+    background-color: #e7f4f8;
+    padding: 50px 30px;
+    margin-top: 50px;
+}
+
+.login-image {
+    width: 100%;
+    height: 650px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.login-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.login-card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 40px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login-heading h3 {
+    color: #17344a;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.login-heading h3 i {
+    color: #0097a7;
+    font-size: 30px;
+}
+
+.login-heading h1 {
+    color: #17344a;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.login-heading p {
+    color: #536b78;
+    font-size: 18px;
+}
+
+.login-section .form-label {
+    color: #17344a;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.login-section .form-label i {
+    margin-right: 8px;
+}
+
+.login-section .form-control {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #b7cad4;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0;
+}
+
+.login-options a {
+    color: red;
+    text-decoration: none;
+}
+
+.login-btn {
+    display: block;
+    width: 100%;
+    background-color: #0097a7;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+.login-btn:hover {
+    background-color: #007a87;
+    color: white;
+}
+
+.login-btn i {
+    margin-right: 10px;
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.signup-link a {
+    color: #0097a7;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+#home {
+    display: none;
+}
+
+#signup {
+    display: none;
+}
+
+#login {
+    display: block;
+}
+
+#home:target {
+    display: block;
+}
+
+#home:target ~ #signup {
+    display: none;
+}
+
+#home:target ~ #login {
+    display: none;
+}
+
+#signup:target {
+    display: block;
+}
+
+#signup:target ~ #login {
+    display: none;
+}
+
+#login:target {
+    display: block;
+}
+
 @media (max-width: 768px) {
 
     .list-group {
@@ -379,4 +541,16 @@
         width: 100%;
     }
 
+    .login-image {
+        height: 300px;
+    }
+
+    .login-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .login-heading h1 {
+        font-size: 28px;
+    }
 }
