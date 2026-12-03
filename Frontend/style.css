@@ -1,0 +1,362 @@
+  .top-bar{
+        background: black;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        width: 100%;
+        padding: 1%;
+        }
+        .top-bar p{
+        margin: 0;
+        text-align: center;
+        width: 90%;
+        }
+        .top-bar a, .top-bar select{
+        margin-left: 1%;
+        color: white;
+        background: black;
+        border: 0;
+        }
+        .navbar{
+        padding: 1% 3%;
+        }
+        .navbar-nav{
+        width: 80%;
+        justify-content: center;
+        }
+        .nav-link{
+        color: black;
+        width: fit-content;
+        }
+        .nav-icon{
+        width: 25px;
+        margin-left: 12px;
+        }
+        .search-box{
+        position: relative;
+        width: 20%;
+        right: 2%;
+        }
+
+.search-box .form-control {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+    text-decoration: none !important;
+}
+
+.search-box .form-control::placeholder {
+    text-decoration: none;
+    color: gray;
+}
+        .form-control{
+        width: 100%;
+        border: 0;
+        background: white;
+        padding-right: 15%;
+        }
+        .search-box .btn{
+        position: absolute;
+        right: 9%;
+        top: 2%;
+        border: 0;
+        padding: 0%;
+        }
+        .search-icon{
+        width: 80%;
+        }
+        .main-content{
+        display: flex;
+        flex-wrap: wrap;
+        }
+        .list-group{
+        width: 20%;
+        margin-top: 4%;
+        }
+        .list-group-item{
+        border: 0;
+        color: black;
+        background: white;
+        }
+        .banner{
+        width: 70%;
+        display: flex;
+        align-items: center;
+        padding: 4%;
+        margin-left: 6%;
+        margin-top: 2%;
+        position: relative;
+        overflow: hidden;
+        min-height: 430px;
+        }
+        .banner-text{
+        color: white;
+        width: 30%;
+        margin-top: -3%;
+        }
+
+.hero-click {
+    position: absolute;
+    left: 6%;
+    bottom: 7%;
+    width: 24%;
+    height: 13%;
+    z-index: 10;
+    cursor: pointer;
+}
+
+
+.health-img {
+    position: absolute;
+    top: 4%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0;
+     margin-right: 4%;
+        margin-top: -1%;
+}
+
+.banner a {
+    position: relative;
+    z-index: 2;
+}
+        .mid-title{
+        display: flex;
+        }
+        .Our-Hospital{
+        border-left: 13px solid red;
+        padding-left: 2%;
+        color: red;
+        }
+        .hospital-service{  
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 90px;
+        margin-left: 90px;
+        }
+        
+.hospital-service .row {
+    width: 100%;
+    margin-top: 40px;
+}
+
+        .colon{
+        margin-top: 22%;
+        margin-right: 3%;
+        }
+        .card{
+        border: none;
+        }
+        .card-img-top{
+        background-color: gray;
+        }
+        .new-price{
+        color: red;
+        }
+
+.medical-img {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background-color: #f5f9fc;
+}
+
+.medical-img .card-img-top {
+   width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.card {
+    height: 100%;
+}
+   .medical-img{
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    background-color: white;
+   }
+    .patient-img{
+        width: 100%;
+      height: 100%;
+        }
+       
+        .discount{
+        position: absolute;
+        top: 3%;
+        left: 2%;
+        background-color: rgb(195, 59, 59);
+        color: white;
+        padding: 1% 4%;
+        }
+        .cart-btn{
+        position: absolute;
+        color: white;
+        width: 100%;
+        background-color: black;
+        transform: translateY(30%);
+        transition: all 0.5s;
+        opacity: 0;
+        left: 0;
+        bottom: 0;
+        }
+        .medical-img:hover .cart-btn{
+        opacity: 1;
+     transform: translateY(-15px);
+        }
+        .Service{
+        background-color: rgb(195, 59, 59);
+        color: white;
+        padding: 1%;
+        text-align: center;
+        width: 15%;
+        margin: 3% auto;
+        text-decoration: none;
+        display: block;
+        }
+        .category-container{
+        display: flex;
+        margin-top: 7%;
+        }
+        .category{
+        margin-right: 2%;
+        }
+        .category img{
+        width: 100%;
+        }
+        .camera-img{
+        margin-top: -6%;
+        }
+        .best-selling{
+        width: 100%;
+        margin-top: -4%;
+        }
+        .best-selling .flash-header{
+        display: block;
+        margin-left: 3%;
+        }
+        .best-selling .product{
+        margin-left: 75%;
+        width: 10%;
+        }
+        .best-selling .card{
+        margin-left: 0%;
+        width: 100%;
+        }
+        .best-selling .card{
+        margin-right: 2%;
+        border: none;
+        }
+        .best-selling .card-img-top{
+        width: 90%;
+        margin-left: 10%;
+        }
+        .best-selling .card-body{
+        margin-left: 10%;
+        }
+        .best-selling .cart-btn{
+        width: 90%;
+        margin-left: 10%;
+        }
+        .best-selling .categories{
+        padding-left: 0.5%;
+        }
+
+.best-selling {
+    display: block;
+    width: 100%;
+    clear: both;
+    padding: 40px 25px;
+}
+
+.best-selling .flash-header {
+    display: block;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.best-selling .flash-header .today {
+    color: #0097a7;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.best-selling .flash-header h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.best-selling .card {
+    width: 100%;
+    height: 100%;
+    padding: 20px 10px;
+    margin: 0;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.best-selling .stat-icon {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+.best-selling .stat-icon {
+  width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin: 0 auto 10px;
+}
+.best-selling .card h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.best-selling .card h2 {
+    font-size: 26px;
+    color: #0097a7;
+}
+.best-selling .card {
+    padding: 15px;
+    min-height: 160px;
+    text-align: center;
+}
+
+.best-selling {
+    display: block;
+    width: 100%;
+    clear: both;
+    margin-top: 40px;
+}
+
+.best-selling .flash-header {
+    display: block;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.best-selling .flash-header .Service {
+    margin-bottom: 8px;
+    color: #0097a7;
+}
+
+.best-selling .flash-header h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
