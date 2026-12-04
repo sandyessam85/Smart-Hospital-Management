@@ -805,3 +805,94 @@
     }
 }
 
+/* MY APPOINTMENTS */
+
+.appointments-page {
+    background-color: #e7f4f8;
+    padding: 50px 20px;
+    min-height: 100vh;
+}
+
+.appointments-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.appointments-header h2 {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.appointments-header p {
+    color: #536b78;
+}
+
+.appointment-stat {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    height: 100%;
+}
+
+.appointment-stat i {
+    color: #0097a7;
+    font-size: 35px;
+}
+
+.appointment-stat h2 {
+    color: #17344a;
+    margin-top: 15px;
+}
+
+.appointment-stat p {
+    color: #536b78;
+}
+
+.appointments-table {
+    background-color: white;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 12px;
+}
+
+.appointments-table h3 {
+    color: #17344a;
+    margin-bottom: 25px;
+}
+
+.appointments-buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.appointment-link {
+    display: inline-block;
+    background-color: #0097a7;
+    color: white;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.appointment-link:hover {
+    background-color: #007a87;
+    color: white;
+}
+
+
+/* SHOW MY APPOINTMENTS */
+
+#my-appointments {
+    display: none;
+}
+
+#my-appointments:target {
+    display: block;
+}
+
+#my-appointments:target ~ #login {
+    display: none;
+}
+
