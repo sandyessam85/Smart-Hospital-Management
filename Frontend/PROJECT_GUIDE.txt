@@ -1,0 +1,43 @@
+SMART HOSPITAL - PROJECT GUIDE
+==============================
+
+HOW TO RUN
+----------
+1. Keep all 22 root HTML pages, style.css, script.js, and images/ together.
+2. Open home.html in a browser.
+3. Use the shared navigation bar to move between pages.
+
+JAVASCRIPT FEATURES
+-------------------
+1. Shared navigation
+   script.js creates the same responsive navigation bar on every page.
+   It also highlights the current page and closes the mobile menu after a link
+   is selected.
+
+2. Homepage announcement
+   The 24/7 announcement plays once on the homepage, then JavaScript removes it.
+
+3. Department search and sort
+   The departments page filters cards as you type and can sort them by name.
+
+4. Dashboard
+   dashboard.html reads patient, doctor, appointment, and emergency records
+   from localStorage. It animates the totals and shows the latest saved actions.
+
+5. Existing hospital interactions
+   Patient records, doctor records, booking, waiting-list operations, and
+   emergency cases use the existing front-end demo functions in script.js.
+
+DATA STRUCTURES USED
+--------------------
+- Array: stores patient, doctor, appointment, waiting-list, and emergency records.
+- Map: creates a patient index using the Patient ID as the key.
+- Queue (FIFO): serves waiting-list patients in arrival order.
+- Priority Queue: orders emergency cases by medical priority using a Binary Heap.
+
+IMPORTANT LIMITATION
+--------------------
+This is a front-end learning demo. Data is saved in localStorage on the current
+browser/device only. It is not a real backend or a secure hospital database.
+Static sample content already written in some HTML pages is separate from the
+records that users add during a demo session.
