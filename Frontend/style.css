@@ -1,4 +1,3 @@
-  
 
 .top-bar {
     background: black;
@@ -569,7 +568,7 @@
 }
 
 .account-header h2 {
-    color: #17344a;
+     color: #17344a;
     font-weight: bold;
 }
 
@@ -611,7 +610,7 @@
 }
 
 .account-stat h2 {
-    color: #17344a;
+    color:#007a87;
     font-weight: bold;
     margin-top: 15px;
 }
@@ -646,19 +645,7 @@
     display: none;
 }
 
-.booking-section {
-    background-color: #e7f4f8;
-    padding: 40px;
-    text-align: center;
-}
 
-.booking-section h2 {
-    color: #17344a;
-}
-
-.booking-section p {
-    color: #536b78;
-}
 #booking {
     display: none;
 }
@@ -709,6 +696,9 @@
     width: 100%;
     border-radius: 10px;
     margin-top: 15px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
 }
 
 .booking-btn:hover {
@@ -792,12 +782,6 @@
     color: white;
 }
 
-.booking-btn {
-    display: block;
-    text-align: center;
-    text-decoration: none;
-    color: white;
-}
 
 @media (max-width: 768px) {
     .success-card {
@@ -929,8 +913,8 @@
 .doctor-photo {
     width: 100%;
     height: 240px;
-  object-fit: contain;
-object-position: top center;
+    object-fit: contain;
+    object-position: top center;
     border-radius: 12px;
     margin-bottom: 20px;
 }
@@ -1008,5 +992,807 @@ object-position: top center;
 
 #doctors-schedule:target ~ #login {
     display: none;
+}
+
+/* PATIENT WAITING LIST */
+
+.waiting-page {
+    background-color: #e7f4f8;
+    padding: 50px 20px;
+    min-height: 100vh;
+}
+
+.waiting-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.waiting-header h2 {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.waiting-header p {
+    color: #536b78;
+}
+
+.waiting-stat {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    height: 100%;
+}
+
+.waiting-stat i {
+    color: #0097a7;
+    font-size: 35px;
+}
+
+.waiting-stat h2 {
+    color: #17344a;
+    margin-top: 15px;
+}
+
+.waiting-stat p {
+    color: #536b78;
+}
+
+.waiting-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 35px;
+}
+
+.waiting-box h3 {
+    color: #17344a;
+    margin-bottom: 25px;
+}
+
+.waiting-box .form-label {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.waiting-box th {
+    color: #17344a;
+}
+
+.waiting-btn {
+    background-color: #0097a7;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+.waiting-btn:hover {
+    background-color: #007a87;
+}
+
+.waiting-back {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.waiting-back a {
+    color: #0097a7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SHOW WAITING LIST */
+
+#waiting-list {
+    display: none;
+}
+
+#waiting-list:target {
+    display: block;
+}
+
+#waiting-list:target ~ #login {
+    display: none;
+}
+
+/* DEPARTMENTS PAGE */
+
+.departments-page {
+    background-color: #e7f4f8;
+    padding: 50px 20px;
+    min-height: 100vh;
+}
+
+.departments-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.departments-header h2 {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.departments-header p {
+    color: #536b78;
+}
+
+.departments-filter {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.departments-filter .form-label {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.department-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    height: auto;
+    max-width: 430px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.department-icon {
+    color: #0097a7;
+    font-size: 45px;
+}
+
+.department-card h3 {
+    color: #17344a;
+    margin-top: 15px;
+}
+
+.department-card p {
+    color: #536b78;
+    margin-top: 15px;
+}
+
+.department-times {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.department-times span {
+    background-color: #e7f4f8;
+    color: #17344a;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.department-buttons {
+    margin-top: 25px;
+}
+
+.department-btn {
+    display: inline-block;
+    background-color: #0097a7;
+    color: white;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.department-btn:hover {
+    background-color: #007a87;
+    color: white;
+}
+
+.department-card .department-note {
+    color: #0097a7;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.departments-back {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.departments-back a {
+    color: #0097a7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SHOW DEPARTMENTS PAGE */
+
+#departments-page {
+    display: none;
+}
+
+#departments-page:target {
+    display: block;
+}
+
+#departments-page:target ~ #login {
+    display: none;
+}
+
+.department-photo {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* PATIENT MENU */
+
+.patient-menu span {
+    color: gray;
+}
+
+
+/* ADD PATIENT PAGE */
+
+.add-patient-page {
+    background-color: #e7f4f8;
+    min-height: 100vh;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.add-patient-page h2 {
+    color: #17344a;
+}
+
+.add-patient-page p {
+    color: #536b78;
+}
+
+.add-patient-card {
+    background-color: white;
+    width: 60%;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.add-patient-card .form-label {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.add-patient-btn {
+    background-color: #0097a7;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.add-patient-btn:hover {
+    background-color: #007a87;
+}
+
+#add-patient {
+    display: none;
+}
+
+#add-patient:target {
+    display: block;
+}
+
+#add-patient:target ~ #login {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .add-patient-card {
+        width: 100%;
+    }
+}
+
+.patient-menu summary {
+    padding: 10px;
+    cursor: pointer;
+    direction: rtl;
+    text-align: left;
+    color: black;
+}
+
+.patient-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.patient-menu summary::after {
+    content: "⌄";
+    position: absolute;
+    right: 10px;
+}
+
+.patient-menu {
+    width: 100%;
+}
+
+.patient-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+    background-color: white;
+    border: none;
+    color: black;
+    text-align: left;
+    cursor: pointer;
+}
+
+.patient-toggle i {
+    transform: rotate(90deg);
+}
+
+.patient-toggle.collapsed i {
+    transform: rotate(0deg);
+}
+
+.patient-menu a,
+.patient-menu span {
+    display: block;
+    padding: 7px 15px;
+    color: black;
+    text-decoration: none;
+}
+
+.patient-menu a:hover {
+    background-color: #e7f4f8;
+}
+
+/* VIEW PATIENTS */
+
+.view-patients-page {
+    background-color: #e7f4f8;
+    min-height: 100vh;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.view-patients-page h2 {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.view-patients-page p {
+    color: #536b78;
+}
+
+.patients-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.patients-box .form-label {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.patients-box th {
+    color: #17344a;
+}
+
+.patients-box td {
+    padding: 15px;
+}
+
+.patients-btn {
+    display: inline-block;
+    background-color: #0097a7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.patients-btn:hover {
+    background-color: #007a87;
+    color: white;
+}
+
+.patients-back {
+    display: inline-block;
+    margin-top: 30px;
+    color: #0097a7;
+    text-decoration: none;
+}
+
+/* SHOW VIEW PATIENTS */
+
+#view-patients {
+    display: none;
+}
+
+#view-patients:target {
+    display: block;
+}
+
+#view-patients:target ~ #login {
+    display: none;
+}
+
+/* SEARCH AND DELETE PATIENT */
+
+.patient-action-page {
+    background-color: #e7f4f8;
+    min-height: 100vh;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.patient-action-page h2 {
+    color: #17344a;
+}
+
+.patient-action-page p {
+    color: #536b78;
+}
+
+.patient-action-card {
+    background-color: white;
+    width: 65%;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.patient-action-card h3 {
+    color: #17344a;
+    margin-bottom: 25px;
+}
+
+.patient-action-card .form-label {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.patient-action-btn {
+    background-color: #0097a7;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.patient-action-btn:hover {
+    background-color: #007a87;
+}
+
+.delete-warning {
+    background-color: #fff3cd;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.delete-warning i {
+    color: #b7791f;
+    font-size: 25px;
+}
+
+.delete-warning p {
+    color: #856404;
+    margin-top: 10px;
+}
+
+.delete-patient-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.delete-patient-btn:hover {
+    background-color: #b02a37;
+}
+
+/* SHOW SEARCH PATIENT */
+
+#search-patient {
+    display: none;
+}
+
+#search-patient:target {
+    display: block;
+}
+
+#search-patient:target ~ #login {
+    display: none;
+}
+
+/* SHOW DELETE PATIENT */
+
+#delete-patient {
+    display: none;
+}
+
+#delete-patient:target {
+    display: block;
+}
+
+#delete-patient:target ~ #login {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .patient-action-card {
+        width: 100%;
+    }
+}
+
+/* SHOW UPDATE PATIENT */
+
+#update-patient {
+    display: none;
+}
+
+#update-patient:target {
+    display: block;
+}
+
+#update-patient:target ~ #login {
+    display: none;
+}
+
+/* DOCTOR MANAGEMENT */
+
+.doctor-management-page {
+    background-color: #e7f4f8;
+    padding: 50px 20px;
+    min-height: 100vh;
+}
+
+.doctor-management-page > .container > p {
+    color: #536b78;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.doctor-management-box {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+}
+
+.doctor-management-box h3 {
+    color: #17344a;
+    margin-bottom: 25px;
+}
+
+.doctor-management-box .form-label {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.doctor-management-btn {
+    display: inline-block;
+    background-color: #0097a7;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 20px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.doctor-management-btn:hover {
+    background-color: #007a87;
+    color: white;
+}
+
+.doctor-delete-btn {
+    background-color: #dc3545;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#doctor-add,
+#doctor-view,
+#doctor-search,
+#doctor-update,
+#doctor-delete {
+    display: none;
+}
+
+#doctor-add:target,
+#doctor-view:target,
+#doctor-search:target,
+#doctor-update:target,
+#doctor-delete:target {
+    display: block;
+}
+
+#doctor-add:target ~ #login,
+#doctor-view:target ~ #login,
+#doctor-search:target ~ #login,
+#doctor-update:target ~ #login,
+#doctor-delete:target ~ #login {
+    display: none;
+}
+
+.doctor-management-page h2 {
+    text-align: center;
+    color: #17344a;
+    margin-bottom: 30px;
+}
+
+#doctor-management:target {
+    display: block;
+}
+
+#doctor-management:target ~ #login {
+    display: none;
+}
+
+/* EMERGENCY MANAGEMENT */
+
+.emergency-page {
+    background-color: #e7f4f8;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+.emergency-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.emergency-header h2 {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.emergency-header p {
+    color: #536b78;
+}
+
+.emergency-stat {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.emergency-stat i {
+    color: #0097a7;
+    font-size: 35px;
+}
+
+.emergency-stat h2 {
+    color: #17344a;
+    margin-top: 15px;
+}
+
+.emergency-stat p {
+    color: #536b78;
+}
+
+.emergency-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 35px;
+}
+
+.emergency-box h3 {
+    color: #17344a;
+    margin-bottom: 25px;
+}
+
+.emergency-box .form-label {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.emergency-box th {
+    color: #17344a;
+}
+
+.emergency-box td {
+    padding: 15px;
+}
+
+.emergency-btn {
+    background-color: #0097a7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+.emergency-btn:hover {
+    background-color: #007a87;
+}
+
+.emergency-back {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.emergency-back a {
+    color: #0097a7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SHOW EMERGENCY MANAGEMENT */
+
+#emergency-management {
+    display: none;
+}
+
+#emergency-management:target {
+    display: block;
+}
+
+#emergency-management:target ~ #login {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .emergency-box {
+        padding: 20px;
+    }
+}
+
+/* MY ACCOUNT BUTTONS */
+
+#account .btn-primary {
+    background-color: #0097a7;
+    border-color: #0097a7;
+    color: white;
+}
+
+#account .btn-primary:hover {
+    background-color: #007a87;
+    border-color: #007a87;
+    color: white;
+}
+
+#account .btn-outline-primary {
+    background-color: white;
+    border-color: #0097a7;
+    color: #0097a7;
+}
+
+#account .btn-outline-primary:hover {
+    background-color: #0097a7;
+    border-color: #0097a7;
+    color: white;
 }
 

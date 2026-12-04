@@ -59,15 +59,18 @@
     Doctors
 </a>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#services">
-                            Departments
-                        </a>
-                    </li>
+                   <a class="nav-link" href="#departments-page">
+    Departments
+</a>
 
-                        <li class="nav-item">
+          <li class="nav-item">
     <a class="nav-link" href="#booking">
         Book Appointment
+    </a>
+</li>
+<li class="nav-item">
+    <a class="nav-link" href="#waiting-list">
+        Waiting List
     </a>
 </li>
                     </li>
@@ -76,18 +79,8 @@
     My Account
 </a>
 
-
                     </li>
-
                 </ul>
-
-                <form class="search-box" role="search">
-                    <input
-                        class="form-control"
-                        type="search"
-                        placeholder="What are you looking for?">
-                </form>
-
             </div>
         </div>
     </nav>
@@ -96,20 +89,69 @@
 
         <div class="list-group">
 
-            <select class="list-group-item list-group-item-action">
-                <option>Patient Management</option>
-                <option>Add Patient</option>
-                <option>View Patients</option>
-                <option>Search Patient</option>
-                <option>Delete Patient</option>
-            </select>
+           
 
-            <select class="list-group-item list-group-item-action">
-                <option>Doctor Management</option>
-                <option>Add Doctor</option>
-                <option>View Doctors</option>
-                <option>Doctor Schedule</option>
-            </select>
+<div class="patient-menu">
+
+    <button class="patient-toggle collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#patientOptions">
+
+        Patient Management
+
+        <i class="bi bi-chevron-right"></i>
+
+    </button>
+
+    <div class="collapse" id="patientOptions">
+
+        <a href="#add-patient">Add Patient</a>
+
+      <a href="#view-patients">View Patients</a>
+      <a href="#update-patient">Update Patient</a>
+
+        <a href="#search-patient">Search Patient</a>
+<a href="#delete-patient">Delete Patient</a>
+    </div>
+
+</div>
+
+
+           
+<div class="patient-menu">
+
+    <button class="patient-toggle collapsed"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#doctorOptions">
+
+        Doctor Management
+
+        <i class="bi bi-chevron-right"></i>
+
+    </button>
+
+   
+<div class="collapse" id="doctorOptions">
+
+    <a href="#doctor-add">Add Doctor</a>
+
+    <a href="#doctor-view">View Doctors</a>
+
+    <a href="#doctor-search">Search Doctor</a>
+
+    <a href="#doctor-update">Update Doctor</a>
+
+    <a href="#doctor-delete">Delete Doctor</a>
+
+    <a href="#doctors-schedule">Doctor Schedule</a>
+
+</div>
+
+
+</div>
+
 
             <a href="#services"
                class="list-group-item list-group-item-action">
@@ -136,10 +178,10 @@
                 Dashboard & Statistics
             </a>
 
-            <a href="#emergency"
-               class="list-group-item list-group-item-action">
-                Emergency Management
-            </a>
+            <a href="#emergency-management"
+   class="list-group-item list-group-item-action">
+    Emergency Management
+</a>
 
         </div>
 
@@ -1360,6 +1402,1416 @@
     </div>
 
 </section>
+
+
+<section class="waiting-page" id="waiting-list">
+
+    <div class="container">
+
+        <div class="waiting-header">
+            <h2>Patient Waiting List</h2>
+            <p>Manage patients waiting for their appointments</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="waiting-stat">
+                    <i class="bi bi-people"></i>
+                    <h2>3</h2>
+                    <p>Total Patients</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="waiting-stat">
+                    <i class="bi bi-clock"></i>
+                    <h2>2</h2>
+                    <p>Waiting Patients</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="waiting-stat">
+                    <i class="bi bi-person-check"></i>
+                    <h2>1</h2>
+                    <p>In Consultation</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="waiting-box">
+
+            <h3>Add Patient to Waiting List</h3>
+
+            <form>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label class="form-label">Patient ID</label>
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Enter Patient ID">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Select Doctor</label>
+
+                        <select class="form-select">
+                            <option>Choose Doctor</option>
+                            <option>Dr. Sandy Essam</option>
+                            <option>Dr. Ziad Ahmed</option>
+                            <option>Dr. Selvia Gerges</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="button" class="waiting-btn">
+                    Add to Waiting List
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="waiting-box">
+
+            <h3>Manage Waiting List</h3>
+
+            <div class="row g-3">
+
+                <div class="col-md-4">
+                    <label class="form-label">Search Patient</label>
+                    <input type="search"
+                           class="form-control"
+                           placeholder="Search by Patient ID">
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">Filter by Doctor</label>
+
+                    <select class="form-select">
+                        <option>All Doctors</option>
+                        <option>Dr. Sandy Essam</option>
+                        <option>Dr. Ziad Ahmed</option>
+                        <option>Dr. Selvia Gerges</option>
+                    </select>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">Sort By</label>
+
+                    <select class="form-select">
+                        <option>Arrival Time</option>
+                        <option>Patient ID</option>
+                        <option>Doctor Name</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="table-responsive mt-4">
+
+                <table class="table table-striped">
+
+                    <thead>
+                        <tr>
+                            <th>Queue No.</th>
+                            <th>Patient ID</th>
+                            <th>Doctor</th>
+                            <th>Arrival Time</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>1</td>
+                            <td>P001</td>
+                            <td>Dr. Sandy Essam</td>
+                            <td>09:00 AM</td>
+                            <td>
+                                <span class="badge bg-primary">
+                                    In Consultation
+                                </span>
+                            </td>
+                            <td>
+                                <button type="button"
+                                        class="btn btn-outline-danger">
+                                    Remove
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>P002</td>
+                            <td>Dr. Ziad Ahmed</td>
+                            <td>09:30 AM</td>
+                            <td>
+                                <span class="badge bg-warning text-dark">
+                                    Waiting
+                                </span>
+                            </td>
+                            <td>
+                                <button type="button"
+                                        class="btn btn-outline-danger">
+                                    Remove
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>P003</td>
+                            <td>Dr. Selvia Gerges</td>
+                            <td>10:00 AM</td>
+                            <td>
+                                <span class="badge bg-warning text-dark">
+                                    Waiting
+                                </span>
+                            </td>
+                            <td>
+                                <button type="button"
+                                        class="btn btn-outline-danger">
+                                    Remove
+                                </button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <button type="button" class="waiting-btn">
+                Call Next Patient
+            </button>
+
+        </div>
+
+        <div class="waiting-back">
+            <a href="#home">Back to Home</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="departments-page" id="departments-page">
+
+    <div class="container">
+
+        <div class="departments-header">
+            <h2>Our Medical Departments</h2>
+            <p>Explore our departments and book your appointment</p>
+        </div>
+
+        <div class="departments-filter">
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <label class="form-label">Search Department</label>
+                    <input type="search"
+                           class="form-control"
+                           placeholder="Enter department name">
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Sort By</label>
+                    <select class="form-select">
+                        <option>Department Name</option>
+                        <option>Doctor Name</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- CARDIOLOGY -->
+
+            <div class="col-md-6">
+
+                <div class="department-card">
+                    <img src="images/heart room.png" class="department-photo" alt="Cardiology">
+
+                    <h3>Cardiology</h3>
+
+                    <p>
+                        Heart health and cardiovascular care.
+                    </p>
+
+                    <hr>
+
+                    <p>
+                        <b>Doctor:</b> Dr. Sandy Essam
+                    </p>
+
+                    <p>
+                        <b>Working Days:</b>
+                        Saturday, Monday, Wednesday
+                    </p>
+
+                    <p><b>Available Times:</b></p>
+
+                    <div class="department-times">
+                        <span>10:00 AM</span>
+                        <span>11:00 AM</span>
+                        <span>12:30 PM</span>
+                    </div>
+
+                    <div class="department-buttons">
+
+                        <a href="#doctors-schedule"
+                           class="department-btn">
+                            View Doctors
+                        </a>
+
+                        <a href="#booking"
+                           class="department-btn">
+                            Book Appointment
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- DENTISTRY -->
+
+            <div class="col-md-6">
+
+                <div class="department-card">
+                    <img src="images/Dental Treatment Room.png" class="department-photo" alt="Cardiology">
+
+                    <h3>Dentistry</h3>
+
+                    <p>
+                        Dental treatment and oral health care.
+                    </p>
+
+                    <hr>
+
+                    <p>
+                        <b>Doctor:</b> Dr. Ziad Ahmed
+                    </p>
+
+                    <p>
+                        <b>Working Days:</b>
+                        Sunday, Tuesday, Thursday
+                    </p>
+
+                    <p><b>Available Times:</b></p>
+
+                    <div class="department-times">
+                        <span>09:00 AM</span>
+                        <span>10:30 AM</span>
+                        <span>01:00 PM</span>
+                    </div>
+
+                    <div class="department-buttons">
+
+                        <a href="#doctors-schedule"
+                           class="department-btn">
+                            View Doctors
+                        </a>
+
+                        <a href="#booking"
+                           class="department-btn">
+                            Book Appointment
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- NEUROLOGY -->
+
+            <div class="col-md-6">
+
+                <div class="department-card">
+                    <img src="images/Clinic with Brain Imaging.png" class="department-photo" alt="Cardiology">
+
+                    <h3>Neurology</h3>
+
+                    <p>
+                        Brain and nervous system care.
+                    </p>
+
+                    <hr>
+
+                    <p>
+                        <b>Doctor:</b> Dr. Selvia Gerges
+                    </p>
+
+                    <p>
+                        <b>Working Days:</b>
+                        Monday, Wednesday, Friday
+                    </p>
+
+                    <p><b>Available Times:</b></p>
+
+                    <div class="department-times">
+                        <span>11:00 AM</span>
+                        <span>01:30 PM</span>
+                        <span>03:00 PM</span>
+                    </div>
+
+                    <div class="department-buttons">
+
+                        <a href="#doctors-schedule"
+                           class="department-btn">
+                            View Doctors
+                        </a>
+
+                        <a href="#booking"
+                           class="department-btn">
+                            Book Appointment
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LABORATORY -->
+
+            <div class="col-md-6">
+
+                <div class="department-card">
+                    <img src="images/Laboratory.png" class="department-photo" alt="Cardiology">
+
+                    <h3>Laboratory</h3>
+
+                    <p>
+                        Medical tests and diagnostic services.
+                    </p>
+
+                    <hr>
+
+                    <p><b>Services:</b></p>
+
+                    <p>Blood Tests</p>
+                    <p>Urine Tests</p>
+                    <p>Medical Analysis</p>
+
+                    <p class="department-note">
+                        Laboratory appointments will be available soon.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="departments-back">
+            <a href="#home">Back to Home</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="add-patient-page" id="add-patient">
+
+    <div class="container">
+
+        <h2>Add New Patient</h2>
+
+        <p>Enter patient information</p>
+
+        <div class="add-patient-card">
+
+            <form>
+
+                <div class="mb-3">
+                    <label class="form-label">Patient ID</label>
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Enter Patient ID"
+                           required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Full Name</label>
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Enter Patient Name"
+                           required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Age</label>
+                    <input type="number"
+                           class="form-control"
+                           placeholder="Enter Age"
+                           min="0"
+                           required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Gender</label>
+
+                    <select class="form-select" required>
+                        <option value="">Choose Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Phone Number</label>
+                    <input type="tel"
+                           class="form-control"
+                           placeholder="Enter Phone Number"
+                           required>
+                </div>
+
+                <button type="button" class="add-patient-btn">
+                    Add Patient
+                </button>
+
+            </form>
+
+        </div>
+
+        <a href="#home" class="back-home">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+<section class="view-patients-page" id="view-patients">
+
+    <div class="container">
+
+        <h2>Patient Records</h2>
+        <p>View and manage hospital patients</p>
+
+        <div class="patients-box">
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+
+                    <label class="form-label">
+                        Search Patient
+                    </label>
+
+                    <input type="search"
+                           class="form-control"
+                           placeholder="Search by Patient ID or Name">
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <label class="form-label">
+                        Sort By
+                    </label>
+
+                    <select class="form-select">
+                        <option>Patient Name</option>
+                        <option>Patient ID</option>
+                        <option>Age</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="table-responsive mt-4">
+
+                <table class="table table-striped">
+
+                    <thead>
+                        <tr>
+                            <th>Patient ID</th>
+                            <th>Full Name</th>
+                            <th>Age</th>
+                            <th>Gender</th>
+                            <th>Phone Number</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>P001</td>
+                            <td>Sarah Ahmed</td>
+                            <td>25</td>
+                            <td>Female</td>
+                            <td>01012345678</td>
+                        </tr>
+
+                        <tr>
+                            <td>P002</td>
+                            <td>Omar Khaled</td>
+                            <td>30</td>
+                            <td>Male</td>
+                            <td>01112345678</td>
+                        </tr>
+
+                        <tr>
+                            <td>P003</td>
+                            <td>Mona Ali</td>
+                            <td>22</td>
+                            <td>Female</td>
+                            <td>01212345678</td>
+                        </tr>
+
+                        <tr>
+                            <td>P004</td>
+                            <td>Youssef Mohamed</td>
+                            <td>27</td>
+                            <td>Male</td>
+                            <td>01098765432</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <a href="#add-patient" class="patients-btn">
+                Add New Patient
+            </a>
+
+        </div>
+
+        <a href="#home" class="patients-back">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+<section class="patient-action-page" id="search-patient">
+
+    <div class="container">
+
+        <h2>Search Patient</h2>
+        <p>Find patient information using Patient ID or Name</p>
+
+        <div class="patient-action-card">
+
+            <h3>Patient Search</h3>
+
+            <form>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Patient ID or Name
+                    </label>
+
+                    <input type="search"
+                           class="form-control"
+                           placeholder="Enter Patient ID or Name"
+                           required>
+
+                </div>
+
+                <button type="button" class="patient-action-btn">
+                    <i class="bi bi-search"></i>
+                    Search Patient
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="patient-action-card">
+
+            <h3>Search Results</h3>
+
+            <p>
+                Patient information will appear here
+                after searching.
+            </p>
+
+        </div>
+
+        <a href="#view-patients" class="patients-back">
+            View All Patients
+        </a>
+
+        <a href="#home" class="patients-back">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+<section class="patient-action-page" id="delete-patient">
+
+    <div class="container">
+
+        <h2>Delete Patient</h2>
+        <p>Remove a patient record from the hospital system</p>
+
+        <div class="patient-action-card">
+
+            <h3>Patient Information</h3>
+
+            <form>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Patient ID
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Enter Patient ID"
+                           required>
+
+                </div>
+
+                <div class="delete-warning">
+
+                    <i class="bi bi-exclamation-triangle"></i>
+
+                    <p>
+                        Warning: Deleting a patient record
+                        is a sensitive action.
+                        Please verify the Patient ID first.
+                    </p>
+
+                </div>
+
+                <button type="button" class="delete-patient-btn">
+                    <i class="bi bi-trash"></i>
+                    Delete Patient
+                </button>
+
+            </form>
+
+        </div>
+
+        <a href="#view-patients" class="patients-back">
+            View All Patients
+        </a>
+
+        <a href="#home" class="patients-back">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+<section class="patient-action-page" id="update-patient">
+
+    <div class="container">
+
+        <h2>Update Patient</h2>
+        <p>Edit patient information</p>
+
+        <div class="patient-action-card">
+
+            <h3>Patient Details</h3>
+
+            <form>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Patient ID
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Enter Patient ID"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Full Name
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Enter Full Name"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Age
+                    </label>
+
+                    <input type="number"
+                           class="form-control"
+                           placeholder="Enter Age"
+                           min="0"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Gender
+                    </label>
+
+                    <select class="form-select" required>
+                        <option value="">Choose Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Phone Number
+                    </label>
+
+                    <input type="tel"
+                           class="form-control"
+                           placeholder="Enter Phone Number"
+                           required>
+
+                </div>
+
+                <button type="button" class="patient-action-btn">
+                    Save Changes
+                </button>
+
+            </form>
+
+        </div>
+
+        <a href="#view-patients" class="patients-back">
+            View All Patients
+        </a>
+
+        <a href="#home" class="patients-back">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+<section class="doctor-management-page" id="doctor-add">
+
+    <div class="container">
+
+        <h2>Add Doctor</h2>
+
+        <div class="doctor-management-box">
+
+            <form>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label class="form-label">Doctor ID</label>
+                        <input type="text" class="form-control"
+                               placeholder="Enter Doctor ID" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Doctor Name</label>
+                        <input type="text" class="form-control"
+                               placeholder="Enter Doctor Name" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Department</label>
+
+                        <select class="form-select" required>
+                            <option value="">Choose Department</option>
+                            <option>Cardiology</option>
+                            <option>Dentistry</option>
+                            <option>Neurology</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" class="form-control"
+                               placeholder="Enter Phone Number">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Working Days</label>
+                        <input type="text" class="form-control"
+                               placeholder="Example: Saturday, Monday">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Available Time</label>
+                        <input type="text" class="form-control"
+                               placeholder="Example: 10:00 AM - 2:00 PM">
+                    </div>
+
+                </div>
+
+                <button type="button" class="doctor-management-btn">
+                    Add Doctor
+                </button>
+
+            </form>
+
+        </div>
+
+        <a href="#home" class="doctor-management-btn">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="doctor-management-page" id="doctor-view">
+
+    <div class="container">
+
+        <h2>View Doctors</h2>
+
+        <div class="doctor-management-box">
+
+            <h3>Doctor Records</h3>
+
+            <div class="table-responsive">
+
+                <table class="table table-striped">
+
+                    <thead>
+                        <tr>
+                            <th>Doctor ID</th>
+                            <th>Doctor Name</th>
+                            <th>Department</th>
+                            <th>Working Days</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>D001</td>
+                            <td>Dr. Sandy Essam</td>
+                            <td>Cardiology</td>
+                            <td>Saturday, Monday, Wednesday</td>
+                            <td>
+                                <span class="badge bg-success">Active</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>D002</td>
+                            <td>Dr. Ziad Ahmed</td>
+                            <td>Dentistry</td>
+                            <td>Sunday, Tuesday, Thursday</td>
+                            <td>
+                                <span class="badge bg-success">Active</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>D003</td>
+                            <td>Dr. Selvia Gerges</td>
+                            <td>Neurology</td>
+                            <td>Monday, Wednesday, Friday</td>
+                            <td>
+                                <span class="badge bg-success">Active</span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <a href="#home" class="doctor-management-btn">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="doctor-management-page" id="doctor-search">
+
+    <div class="container">
+
+        <h2>Search Doctor</h2>
+
+        <div class="doctor-management-box">
+
+            <h3>Find a Doctor</h3>
+
+            <label class="form-label">Doctor Name or ID</label>
+
+            <input type="search"
+                   class="form-control"
+                   placeholder="Enter Doctor Name or ID">
+
+            <button type="button" class="doctor-management-btn">
+                Search
+            </button>
+
+        </div>
+
+        <div class="doctor-management-box">
+
+            <h3>Search Results</h3>
+
+            <p>Search results will appear here.</p>
+
+        </div>
+
+        <a href="#doctor-view" class="doctor-management-btn">
+            View All Doctors
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="doctor-management-page" id="doctor-update">
+
+    <div class="container">
+
+        <h2>Update Doctor</h2>
+
+        <div class="doctor-management-box">
+
+            <form>
+
+                <div class="mb-3">
+                    <label class="form-label">Doctor ID</label>
+                    <input type="text" class="form-control"
+                           placeholder="Enter Doctor ID" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">New Phone Number</label>
+                    <input type="tel" class="form-control"
+                           placeholder="Enter New Phone Number">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">New Working Days</label>
+                    <input type="text" class="form-control"
+                           placeholder="Enter New Working Days">
+                </div>
+
+                <button type="button" class="doctor-management-btn">
+                    Save Changes
+                </button>
+
+            </form>
+
+        </div>
+
+        <a href="#home" class="doctor-management-btn">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="doctor-management-page" id="doctor-delete">
+
+    <div class="container">
+
+        <h2>Delete Doctor</h2>
+
+        <div class="doctor-management-box">
+
+            <form>
+
+                <div class="mb-3">
+                    <label class="form-label">Doctor ID</label>
+                    <input type="text" class="form-control"
+                           placeholder="Enter Doctor ID" required>
+                </div>
+
+                <p class="text-danger">
+                    Please verify the Doctor ID before deleting.
+                </p>
+
+                <button type="button" class="doctor-delete-btn">
+                    Delete Doctor
+                </button>
+
+            </form>
+
+        </div>
+
+        <a href="#home" class="doctor-management-btn">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+<section class="emergency-page" id="emergency-management">
+
+    <div class="container">
+
+        <div class="emergency-header">
+            <h2>Emergency Management</h2>
+            <p>Manage emergency cases based on priority</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="emergency-stat">
+                    <i class="bi bi-hospital"></i>
+                    <h2>6</h2>
+                    <p>Total Cases</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="emergency-stat">
+                    <i class="bi bi-clock"></i>
+                    <h2>3</h2>
+                    <p>Waiting Cases</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="emergency-stat">
+                    <i class="bi bi-check-circle"></i>
+                    <h2>3</h2>
+                    <p>Completed Cases</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- ADD EMERGENCY CASE -->
+
+        <div class="emergency-box">
+
+            <h3>Add Emergency Case</h3>
+
+            <form>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+
+                        <label class="form-label">
+                            Patient ID
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Enter Patient ID"
+                               required>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label class="form-label">
+                            Patient Name
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Enter Patient Name"
+                               required>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label class="form-label">
+                            Priority Level
+                        </label>
+
+                        <select class="form-select" required>
+
+                            <option value="">
+                                Select Priority
+                            </option>
+
+                            <option>Critical</option>
+                            <option>Urgent</option>
+                            <option>Normal</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label class="form-label">
+                            Arrival Time
+                        </label>
+
+                        <input type="time"
+                               class="form-control"
+                               required>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label class="form-label">
+                            Case Description
+                        </label>
+
+                        <textarea class="form-control"
+                                  rows="3"
+                                  placeholder="Enter case description"></textarea>
+
+                    </div>
+
+                </div>
+
+                <button type="button" class="emergency-btn">
+                    Add Emergency Case
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- SEARCH AND SORT -->
+
+        <div class="emergency-box">
+
+            <h3>Emergency Priority Queue</h3>
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+
+                    <label class="form-label">
+                        Search Patient
+                    </label>
+
+                    <input type="search"
+                           class="form-control"
+                           placeholder="Search by Patient ID">
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <label class="form-label">
+                        Sort By
+                    </label>
+
+                    <select class="form-select">
+
+                        <option>Priority Level</option>
+                        <option>Arrival Time</option>
+                        <option>Patient ID</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- EMERGENCY TABLE -->
+
+            <div class="table-responsive mt-4">
+
+                <table class="table table-striped">
+
+                    <thead>
+
+                        <tr>
+                            <th>Patient ID</th>
+                            <th>Patient Name</th>
+                            <th>Priority</th>
+                            <th>Arrival Time</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>P003</td>
+                            <td>Mona Ali</td>
+
+                            <td>
+                                <span class="badge bg-danger">
+                                    Critical
+                                </span>
+                            </td>
+
+                            <td>10:15 AM</td>
+
+                            <td>
+                                <span class="badge bg-warning text-dark">
+                                    Waiting
+                                </span>
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>P001</td>
+                            <td>Sarah Ahmed</td>
+
+                            <td>
+                                <span class="badge bg-warning text-dark">
+                                    Urgent
+                                </span>
+                            </td>
+
+                            <td>10:00 AM</td>
+
+                            <td>
+                                <span class="badge bg-warning text-dark">
+                                    Waiting
+                                </span>
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>P002</td>
+                            <td>Omar Khaled</td>
+
+                            <td>
+                                <span class="badge bg-success">
+                                    Normal
+                                </span>
+                            </td>
+
+                            <td>09:30 AM</td>
+
+                            <td>
+                                <span class="badge bg-warning text-dark">
+                                    Waiting
+                                </span>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <button type="button" class="emergency-btn">
+                Call Next Patient
+            </button>
+
+        </div>
+
+
+        <!-- UPDATE CASE STATUS -->
+
+        <div class="emergency-box">
+
+            <h3>Update Case Status</h3>
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+
+                    <label class="form-label">
+                        Patient ID
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Enter Patient ID">
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <label class="form-label">
+                        Case Status
+                    </label>
+
+                    <select class="form-select">
+
+                        <option>Waiting</option>
+                        <option>In Treatment</option>
+                        <option>Completed</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <button type="button" class="emergency-btn">
+                Update Status
+            </button>
+
+        </div>
+
+
+        <div class="emergency-back">
+
+            <a href="#home">
+                Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
 
 
 <section class="login-section" id="login">
