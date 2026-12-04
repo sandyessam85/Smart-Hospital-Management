@@ -896,3 +896,117 @@
     display: none;
 }
 
+/* DOCTORS SCHEDULE */
+
+.doctors-schedule {
+    background-color: #e7f4f8;
+    padding: 50px 20px;
+    min-height: 100vh;
+}
+
+.doctors-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.doctors-header h2 {
+    color: #17344a;
+    font-weight: bold;
+}
+
+.doctors-header p {
+    color: #536b78;
+}
+
+.doctor-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+}
+
+.doctor-photo {
+    width: 100%;
+    height: 240px;
+  object-fit: contain;
+object-position: top center;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.doctor-card h3 {
+    color: #17344a;
+    font-size: 23px;
+}
+
+.doctor-specialty {
+    color: #0097a7;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.doctor-card p {
+    margin-top: 15px;
+}
+
+.doctor-times {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.doctor-times span {
+    background-color: #e7f4f8;
+    color: #17344a;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.doctor-availability {
+    color: green;
+    font-weight: bold;
+}
+
+.doctor-book-btn {
+    display: block;
+    background-color: #0097a7;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.doctor-book-btn:hover {
+    background-color: #007a87;
+    color: white;
+}
+
+.doctors-back {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.doctors-back a {
+    color: #0097a7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SHOW DOCTORS PAGE */
+
+#doctors-schedule {
+    display: none;
+}
+
+#doctors-schedule:target {
+    display: block;
+}
+
+#doctors-schedule:target ~ #login {
+    display: none;
+}
+
