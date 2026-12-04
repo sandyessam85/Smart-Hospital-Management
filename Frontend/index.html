@@ -67,11 +67,16 @@
                         </a>
                     </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#appointments">
-                            Appointments
-                        </a>
+                        <li class="nav-item">
+    <a class="nav-link" href="#booking">
+        Book Appointment
+    </a>
+</li>
                     </li>
+                    <a class="nav-link" href="#account">
+    <i class="bi bi-person-circle"></i>
+    My Account
+</a>
 
 
                     </li>
@@ -790,6 +795,294 @@
     </div>
 
 </section>
+
+
+<section class="booking-section" id="booking">
+
+    <div class="container">
+
+        <h2>Book Appointment</h2>
+        <p>Schedule your next hospital visit</p>
+
+        <div class="booking-card">
+
+            <form>
+
+                <div class="mb-3">
+                    <label class="form-label">Patient Name</label>
+                    <input type="text" class="form-control"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Department</label>
+
+                    <select class="form-select" required>
+                        <option value="">Choose Department</option>
+                        <option>Cardiology</option>
+                        <option>Dentistry</option>
+                        <option>Neurology</option>
+                        <option>Pediatrics</option>
+                        <option>Orthopedics</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Doctor</label>
+
+                    <select class="form-select" required>
+                        <option value="">Choose Doctor</option>
+                        <option>Dr. Ahmed</option>
+                        <option>Dr. Mona</option>
+                        <option>Dr. Ali</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Appointment Date</label>
+                    <input type="date" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Appointment Time</label>
+                    <input type="time" class="form-control" required>
+                </div>
+<a href="#booking-success" class="booking-btn">
+    Book Now
+</a>
+
+            </form>
+
+        </div>
+
+        <a href="#home" class="back-home">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="booking-success" id="booking-success">
+
+    <div class="container">
+
+        <div class="success-card">
+
+            <i class="bi bi-check-circle-fill"></i>
+
+            <h2>Appointment Request Submitted!</h2>
+
+            <p>
+                Your appointment request has been
+                submitted successfully.
+            </p>
+
+            <h4>Pending Confirmation</h4>
+
+            <p>
+                You can check your appointment status
+                in My Account.
+            </p>
+
+            <div class="row g-3 mt-4">
+
+                <div class="col-md-6">
+
+                    <a href="#home" class="success-btn">
+                        Back to Home
+                    </a>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <a href="#account" class="success-btn">
+                        My Account
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="account-section" id="account">
+
+    <div class="container">
+
+        <div class="account-header">
+
+            <h2>My Account</h2>
+            <p>Welcome to your patient dashboard</p>
+
+            <a href="#home" class="btn btn-outline-primary">
+                Back to Home
+            </a>
+
+        </div>
+
+        <div class="account-profile">
+
+            <h3>
+                <i class="bi bi-person-circle"></i>
+                Sandy Essam
+            </h3>
+
+            <p>Patient ID: P001</p>
+
+            <hr>
+
+            <div class="row">
+
+                <div class="col-md-6">
+                    <p><b>Age:</b> 20</p>
+                    <p><b>Email:</b> sandy@gmail.com</p>
+                </div>
+
+                <div class="col-md-6">
+                    <p><b>Phone:</b> 01012345678</p>
+                    <p><b>Gender:</b> Female</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <h3 class="account-title">My Health Overview</h3>
+
+        <div class="row g-4">
+
+            <div class="col-md-3 col-sm-6">
+
+                <div class="account-stat">
+
+                    <i class="bi bi-hospital"></i>
+
+                    <h2>12</h2>
+
+                    <p>Hospital Visits</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+
+                <div class="account-stat">
+
+                    <i class="bi bi-calendar-check"></i>
+
+                    <h2>2</h2>
+
+                    <p>Upcoming Appointments</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+
+                <div class="account-stat">
+
+                    <i class="bi bi-person-badge"></i>
+
+                    <h2>4</h2>
+
+                    <p>Doctors Visited</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+
+                <div class="account-stat">
+
+                    <i class="bi bi-file-earmark-medical"></i>
+
+                    <h2>3</h2>
+
+                    <p>Medical Reports</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="account-history">
+
+            <h3>My Visit History</h3>
+
+            <div class="table-responsive">
+
+                <table class="table table-striped">
+
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Department</th>
+                            <th>Doctor</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>20 Nov 2026</td>
+                            <td>Cardiology</td>
+                            <td>Dr. Ahmed</td>
+                            <td>Completed</td>
+                        </tr>
+
+                        <tr>
+                            <td>10 Oct 2026</td>
+                            <td>Dentistry</td>
+                            <td>Dr. Mona</td>
+                            <td>Completed</td>
+                        </tr>
+
+                        <tr>
+                            <td>15 Sep 2026</td>
+                            <td>Laboratory</td>
+                            <td>Dr. Ali</td>
+                            <td>Completed</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <div class="account-history">
+
+            <h3>My Next Appointment</h3>
+
+            <p><b>Department:</b> Cardiology</p>
+
+            <p><b>Doctor:</b> Dr. Ahmed</p>
+
+            <p><b>Date:</b> 15 Dec 2026</p>
+
+            <p><b>Time:</b> 10:30 AM</p>
+
+        </div>
+
+    </div>
+
+</section>
+
 
 <section class="login-section" id="login">
 
