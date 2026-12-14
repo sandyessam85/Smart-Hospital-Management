@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments | Smart Hospital Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site-navigation"></div>
+
+<section class="departments-page" id="departments-page">
+    <div class="container departments-container">
+        <header class="departments-header">
+            <span class="page-kicker">CARE &amp; SPECIALTIES</span>
+            <h1>Our Medical Departments</h1>
+            <p>Find the right department, explore available doctors, and book your visit.</p>
+        </header>
+
+        <div class="departments-filter">
+            <div class="department-search-wrap">
+                <i class="bi bi-search"></i>
+                <input type="search" class="form-control" data-department-search
+                       placeholder="Search departments or services" aria-label="Search departments">
+            </div>
+            <label class="department-sort-wrap">
+                <span>Sort by</span>
+                <select class="form-select" data-department-sort aria-label="Sort departments">
+                    <option value="default">Recommended</option>
+                    <option value="name">Department name</option>
+                </select>
+            </label>
+            <span class="department-result-count" data-department-count>4 departments</span>
+        </div>
+
+        <div class="row g-4 department-grid" data-department-grid>
+            <div class="col-md-6 col-xl-4" data-department-card data-name="cardiology" id="cardiology">
+                <article class="department-card">
+                    <div class="department-image-wrap">
+                        <img src="images/heart room.png" class="department-photo" alt="Cardiology department">
+                        <span class="department-category"><i class="bi bi-heart-pulse"></i> Heart care</span>
+                    </div>
+                    <div class="department-card-content">
+                        <h2>Cardiology</h2>
+                        <p class="department-description">Heart health and cardiovascular care.</p>
+                        <div class="department-detail"><i class="bi bi-person-badge"></i><span><b>Doctor</b>Dr. Sandy Essam</span></div>
+                        <div class="department-detail"><i class="bi bi-calendar-week"></i><span><b>Working days</b>Saturday, Monday, Wednesday</span></div>
+                        <div class="department-availability-label">Available times</div>
+                        <div class="department-times"><span>10:00 AM</span><span>11:00 AM</span><span>12:30 PM</span></div>
+                        <div class="department-buttons">
+                            <a href="doctors-schedule.html#doctors-schedule" class="department-btn department-btn-light">View Doctors</a>
+                            <a href="booking.html#booking" class="department-btn">Book Appointment</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-xl-4" data-department-card data-name="dentistry" id="dentistry">
+                <article class="department-card">
+                    <div class="department-image-wrap">
+                        <img src="images/Dental Treatment Room.png" class="department-photo" alt="Dentistry department">
+                        <span class="department-category"><i class="bi bi-emoji-smile"></i> Dental care</span>
+                    </div>
+                    <div class="department-card-content">
+                        <h2>Dentistry</h2>
+                        <p class="department-description">Dental treatment and oral health care.</p>
+                        <div class="department-detail"><i class="bi bi-person-badge"></i><span><b>Doctor</b>Dr. Ziad Ahmed</span></div>
+                        <div class="department-detail"><i class="bi bi-calendar-week"></i><span><b>Working days</b>Sunday, Tuesday, Thursday</span></div>
+                        <div class="department-availability-label">Available times</div>
+                        <div class="department-times"><span>09:00 AM</span><span>10:30 AM</span><span>01:00 PM</span></div>
+                        <div class="department-buttons">
+                            <a href="doctors-schedule.html#doctors-schedule" class="department-btn department-btn-light">View Doctors</a>
+                            <a href="booking.html#booking" class="department-btn">Book Appointment</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-xl-4" data-department-card data-name="neurology" id="neurology">
+                <article class="department-card">
+                    <div class="department-image-wrap">
+                        <img src="images/Clinic with Brain Imaging.png" class="department-photo" alt="Neurology department">
+                        <span class="department-category"><i class="bi bi-activity"></i> Brain &amp; nerves</span>
+                    </div>
+                    <div class="department-card-content">
+                        <h2>Neurology</h2>
+                        <p class="department-description">Care for the brain and nervous system.</p>
+                        <div class="department-detail"><i class="bi bi-person-badge"></i><span><b>Doctor</b>Dr. Selvia Gerges</span></div>
+                        <div class="department-detail"><i class="bi bi-calendar-week"></i><span><b>Working days</b>Monday, Wednesday, Friday</span></div>
+                        <div class="department-availability-label">Available times</div>
+                        <div class="department-times"><span>11:00 AM</span><span>01:30 PM</span><span>03:00 PM</span></div>
+                        <div class="department-buttons">
+                            <a href="doctors-schedule.html#doctors-schedule" class="department-btn department-btn-light">View Doctors</a>
+                            <a href="booking.html#booking" class="department-btn">Book Appointment</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-xl-4" data-department-card data-name="laboratory" id="laboratory">
+                <article class="department-card">
+                    <div class="department-image-wrap">
+                        <img src="images/Laboratory.png" class="department-photo" alt="Hospital laboratory">
+                        <span class="department-category"><i class="bi bi-eyedropper"></i> Diagnostics</span>
+                    </div>
+                    <div class="department-card-content">
+                        <h2>Laboratory</h2>
+                        <p class="department-description">Medical testing and diagnostic services.</p>
+                        <div class="department-availability-label">Available services</div>
+                        <div class="department-service-tags"><span>Blood tests</span><span>Urine tests</span><span>Medical analysis</span></div>
+                        <p class="department-note"><i class="bi bi-info-circle"></i> Laboratory appointments will be available soon.</p>
+                        <div class="department-buttons department-buttons-single">
+                            <a href="home.html#services" class="department-btn department-btn-light">Explore Services</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div class="department-empty-state" data-department-empty hidden>
+            <i class="bi bi-search"></i>
+            <h3>No departments found</h3>
+            <p>Try another department name or service.</p>
+        </div>
+
+        <div class="departments-back"><a href="home.html#home"><i class="bi bi-arrow-left"></i> Back to Home</a></div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

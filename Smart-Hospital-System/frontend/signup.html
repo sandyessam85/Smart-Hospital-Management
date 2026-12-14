@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page | Smart Hospital Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<div id="site-navigation"></div>
+
+<section class="login-section signup-section" id="signup">
+
+    <div class="container-fluid">
+        <div class="row g-4">
+
+            <div class="col-md-6">
+
+                <div class="login-image ">
+                    <img src="images/login-hospital.jpg"
+                         alt="Smart Hospital Doctors">
+                </div>
+
+            </div>
+
+            <div class="col-md-6">
+
+                <div class="login-card">
+
+                    <div class="login-heading">
+
+                        <h3>
+                            <i class="bi bi-heart-pulse-fill"></i>
+                            Smart Hospital
+                        </h3>
+
+                        <h1>Create Account</h1>
+
+                        <p>Join our hospital management system</p>
+
+                    </div>
+
+                    <form id="signupForm" data-auth-form="signup">
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                <i class="bi bi-person"></i>
+                                Full Name
+                            </label>
+
+                            <input type="text"
+                                   id="signupName"
+                                   name="fullName"
+                                   class="form-control"
+                                   placeholder="Enter your full name"
+                                   autocomplete="name"
+                                   required>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                <i class="bi bi-envelope"></i>
+                                Email Address
+                            </label>
+
+                            <input type="email"
+                                   id="signupEmail"
+                                   name="email"
+                                   class="form-control"
+                                   placeholder="Enter your email address"
+                                   autocomplete="email"
+                                   required>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                <i class="bi bi-telephone"></i>
+                                Phone Number
+                            </label>
+
+                            <input type="tel"
+                                   id="signupPhone"
+                                   name="phone"
+                                   class="form-control"
+                                   placeholder="Enter your phone number"
+                                   autocomplete="tel"
+                                   required>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                <i class="bi bi-lock"></i>
+                                Password
+                            </label>
+
+                            <input type="password"
+                                   id="signupPassword"
+                                   name="password"
+                                   class="form-control"
+                                   placeholder="Enter your password"
+                                   minlength="6"
+                                   autocomplete="new-password"
+                                   required>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                <i class="bi bi-lock-fill"></i>
+                                Confirm Password
+                            </label>
+
+                            <input type="password"
+                                   id="confirmPassword"
+                                   name="confirmPassword"
+                                   class="form-control"
+                                   placeholder="Confirm your password"
+                                   minlength="6"
+                                   autocomplete="new-password"
+                                   required>
+
+                        </div>
+
+                        <div class="mb-4">
+
+                            <input type="checkbox"
+                                   id="terms"
+                                   required>
+
+                            <label for="terms">
+                                I agree to the Terms and Conditions
+                            </label>
+
+                        </div>
+
+                        
+<button type="submit" class="login-btn">
+    <i class="bi bi-person-plus"></i>
+    Create Account
+</button>
+
+
+                    </form>
+                    <p class="auth-demo-note"><i class="bi bi-info-circle"></i> This creates a local demo account in this browser only. Do not use real personal or medical information.</p>
+
+                    <div class="signup-link">
+
+                        <p>
+                            Already have an account?
+                       <a href="login.html#login">Login</a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

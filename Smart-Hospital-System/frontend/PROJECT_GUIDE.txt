@@ -1,0 +1,28 @@
+SMART HOSPITAL - FRONT-END PROJECT GUIDE
+========================================
+
+HOW TO RUN
+----------
+1. Open the project root through VS Code Live Server, or run `python -m http.server 5500` from the project root.
+2. Visit the root index.html (http://localhost:5500 when using Python).
+3. Create a demo account using Sign Up, or use Login after creating the account.
+4. After login, the internal hospital homepage is frontend/home.html.
+5. Keep the HTML files, style.css, script.js, and images/ together inside frontend/.
+
+JAVASCRIPT FEATURES
+-------------------
+1. Shared navigation with responsive mobile behavior and active-page highlighting.
+2. Demo sign-up, login, sign-out, and a browser-tab session. This is not secure server-side authentication.
+3. Homepage announcement, department search and sort, and dashboard counters derived from saved records. The public and internal navigation bars stay visible while scrolling.
+4. Patient and doctor add, view, search, update and delete workflows.
+5. Booking checks doctor working days, listed clinic times and existing reservations; appointments can be cancelled or marked complete.
+6. Waiting-list status moves through Waiting, In Consultation and Completed. Emergency cases move through Waiting, In Treatment and Completed.
+7. The local hospital assistant reads the saved doctor directory, clinic schedules, appointments, waiting list and emergency records. It can answer English and Arabic hospital questions, identifies departments not currently configured, redirects unrelated questions and does not provide medical advice.
+8. My Account displays the signed-in user's name, email and phone from the account created during Sign Up. Account visit and appointment figures are calculated from that account's saved bookings.
+9. Array, Map, FIFO Queue, and Binary Heap Priority Queue examples.
+
+DATA STORAGE LIMITATION
+-----------------------
+The website is a front-end learning demo. Account information and application records are stored in localStorage/sessionStorage in the current browser only. Analytics update from records saved in the current browser. The three doctors shown on the schedule page are seeded into the demo directory once, so the initial doctor count is three; patient, appointment, waiting-list and emergency activity counters begin at zero until records are created. The medical-report counter remains zero because report creation is not included in this version. A local rule-based assistant is included, but it is not a connected large language model or external API. This is not a real hospital backend, secure medical database, or production authentication system.
+
+The C++ CareLink patient-management console is stored separately in backend/carelink-console/. It uses a hash table and a text file, and is not connected to the website through an API.

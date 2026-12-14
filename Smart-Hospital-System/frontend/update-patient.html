@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Patient Page | Smart Hospital Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<div id="site-navigation"></div>
+
+<section class="patient-action-page" id="update-patient">
+
+    <div class="container">
+
+        <h2>Update Patient</h2>
+        <p>Edit patient information</p>
+
+        <div class="patient-action-card">
+
+            <h3>Patient Details</h3>
+
+            <form>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Patient ID
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Enter Patient ID"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Full Name
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           placeholder="Enter Full Name"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Age
+                    </label>
+
+                    <input type="number"
+                           class="form-control"
+                           placeholder="Enter Age"
+                           min="0"
+                           required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Gender
+                    </label>
+
+                    <select class="form-select" required>
+                        <option value="">Choose Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Phone Number
+                    </label>
+
+                    <input type="tel"
+                           class="form-control"
+                           placeholder="Enter Phone Number"
+                           required>
+
+                </div>
+
+                <button type="button" class="patient-action-btn">
+                    Save Changes
+                </button>
+
+            </form>
+
+        </div>
+
+        <a href="view-patients.html#view-patients" class="patients-back">
+            View All Patients
+        </a>
+
+        <a href="home.html#home" class="patients-back">
+            Back to Home
+        </a>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
